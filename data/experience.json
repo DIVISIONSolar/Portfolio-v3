@@ -1,0 +1,51 @@
+[
+  {
+    "company": "Arch Telecom - T-Mobile Authorized Retailer",
+    "title": "Mobile Expert",
+    "start": "December 10, 2026",
+    "end": "Present",
+    "highlights": [
+      "Help customers compare wireless plans, mobile devices, and accessories based on their needs and budget.",
+      "Assist with phone activations, upgrades, and device setup while clearly explaining service options.",
+      "Troubleshoot device and connectivity issues and guide customers through using their phones.",
+      "Provide attentive, personalized service to support customer satisfaction and sales."
+    ]
+  },
+  {
+    "company": "OSL Retail Services",
+    "title": "Mobile Expert",
+    "start": "November 16, 2026",
+    "end": "December 9, 2026",
+    "highlights": [
+      "Help customers compare wireless plans, mobile devices, and accessories based on their needs and budget.",
+      "Assist with phone activations, upgrades, and device setup while clearly explaining service options.",
+      "Troubleshoot device and connectivity issues and guide customers through using their phones.",
+      "Provide attentive, personalized service to support customer satisfaction and sales."
+    ]
+  },
+  {
+    "company": "Ajax Networks, LLC",
+    "title": "Chief Operations Officer (COO)",
+    "start": "February 2026",
+    "end": "October 21, 2026",
+    "highlights": [
+      "Led network architecture and infrastructure planning, including BGP routing, VPN connectivity, and failover configurations to support reliable service.",
+      "Administered firewall policies and coordinated DDoS mitigation and incident response to protect infrastructure and maintain availability.",
+      "Diagnosed network and hardware issues and implemented improvements to strengthen reliability.",
+      "Assembled, repaired, and maintained physical servers to support infrastructure growth and daily operations."
+    ]
+  },
+  {
+    "company": "Skylink Hosting LLC",
+    "title": "Founder & Chief Executive Officer (CEO)",
+    "start": "November 2025",
+    "end": "February 2026",
+    "highlights": [
+      "Founded and operated a hosting company offering virtual private servers, virtual dedicated servers, bare-metal servers, and colocation services.",
+      "Directed infrastructure planning, hardware procurement, and deployment to meet customer requirements and business goals.",
+      "Performed hands-on server assembly, troubleshooting, repair, and preventive maintenance.",
+      "Established service-level agreements, uptime standards, and customer support procedures to deliver consistent service.",
+      "Managed service pricing, operational budgets, and expansion planning."
+    ]
+  }
+]

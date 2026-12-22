@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 export default function About() {
   return (
     <Layout title="About me">
-      <div className="flex flex-grow items-center">
+      <div className="flex grow items-center">
         <div className="w-full">
           <div className="container flex mx-auto justify-center">
             <motion.div

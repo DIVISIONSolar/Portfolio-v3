@@ -4,10 +4,8 @@ import { motion } from "framer-motion";
 import {
   siGithub,
   siDiscord,
-  siTwitter,
-  siInstagram,
-} from "simple-icons/icons";
-import { Linkedin, Mail } from "lucide-react";
+} from "simple-icons";
+import { Mail } from "lucide-react";
 
 export default function Contact() {
   const initialDiscordText = "DIVISIONSolar";
@@ -25,7 +23,7 @@ export default function Contact() {
 
   return (
     <Layout title="Contact me">
-      <div className="flex flex-grow items-center">
+      <div className="flex grow items-center">
         <div className="w-full">
           <div className="container flex mx-auto justify-center">
             <motion.div
@@ -50,7 +48,7 @@ export default function Contact() {
                     <Mail className="mx-auto max-h-12" size={48}>
                       <title>Email</title>
                     </Mail>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       me@joshsevero.dev
                     </p>
                   </a>
@@ -69,7 +67,7 @@ export default function Contact() {
                       <title>{siGithub.title}</title>
                       <path d={siGithub.path} />
                     </svg>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       JoshS
                     </p>
                   </a>
@@ -89,50 +87,10 @@ export default function Contact() {
                     <span className="tooltip bg-gray-800 text-white rounded shadow-lg">
                       {discordText}
                     </span>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       DIVISIONSolar
                     </p>
                   </button>
-                  <a
-                    href="https://joshs.pro/linkedin"
-                    className="bg-gray-800 text-white p-4 text-center rounded space-y-0.5"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Linkedin
-                      fill="currentColor"
-                      strokeWidth="0"
-                      className="mx-auto max-h-12"
-                      size={48}
-                    >
-                      <title>Linkedin</title>
-                    </Linkedin>
-                    <p className="text-white text-xl overflow-ellipsis">
-                      Josh Severo
-                    </p>
-                  </a>
-                  {/* <a href="" className="bg-gray-800 text-white p-4 text-center rounded space-y-0.5" target="_blank" rel="noopener noreferrer">
-                                        <svg
-                                            fill="currentColor"
-                                            className="mx-auto max-h-12"
-                                            viewBox="0 0 24 24"
-                                            xmlns="http://www.w3.org/2000/svg">
-                                            <title>{siTwitter.title}</title>
-                                            <path d={siTwitter.path} />
-                                        </svg>
-                                        <p className="text-white text-xl overflow-ellipsis"></p>
-                                    </a>
-                                    <a href="" className="bg-gray-800 text-white p-4 text-center rounded space-y-0.5" target="_blank" rel="noopener noreferrer">
-                                        <svg
-                                            fill="currentColor"
-                                            className="mx-auto max-h-12"
-                                            viewBox="0 0 24 24"
-                                            xmlns="http://www.w3.org/2000/svg">
-                                            <title>{siInstagram.title}</title>
-                                            <path d={siInstagram.path} />
-                                        </svg>
-                                        <p className="text-white text-xl overflow-ellipsis"></p>
-                                    </a> */}
                 </div>
               </div>
             </motion.div>

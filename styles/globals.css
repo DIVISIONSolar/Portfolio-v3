@@ -1,43 +1,69 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&display=swap');
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-/* Scrollbar */
-html, body {
-    scrollbar-color: #F43F5E #18181B;
-    scrollbar-width: thin;
+/* Apply hover: styles on every device, as Tailwind 3 did */
+@custom-variant hover (&:hover);
+
+@theme {
+    --font-sans: "Space Grotesk";
+
+    --color-gray-50: #fafafa;
+    --color-gray-100: #f4f4f5;
+    --color-gray-200: #e4e4e7;
+    --color-gray-300: #d4d4d8;
+    --color-gray-400: #a1a1aa;
+    --color-gray-500: #71717a;
+    --color-gray-600: #52525b;
+    --color-gray-700: #3f3f46;
+    --color-gray-800: #27272a;
+    --color-gray-900: #18181b;
+    --color-gray-950: #09090b;
+    --color-rose-50: #fff1f2;
+    --color-rose-100: #ffe4e6;
+    --color-rose-200: #fecdd3;
+    --color-rose-300: #fda4af;
+    --color-rose-400: #fb7185;
+    --color-rose-500: #f43f5e;
+    --color-rose-600: #e11d48;
+    --color-rose-700: #be123c;
+    --color-rose-800: #9f1239;
+    --color-rose-900: #881337;
+    --color-rose-950: #4c0519;
+}
+
+/* Hide scrollbars (pages still scroll) */
+* {
+    scrollbar-width: none;
 }
 ::-webkit-scrollbar {
-    width: 5px;
-    height: 15px;
-}
-::-webkit-scrollbar-track-piece {
-    background-color: #18181B;
-}
-::-webkit-scrollbar-thumb:vertical {
-    height: 30px;
-    background-color: #F43F5E;
+    display: none;
 }
 
 /* Links */
-a {
-    @apply text-rose-500;
+@layer base {
+    a {
+        @apply text-rose-500;
+    }
 }
 
-a:hover {
-    @apply text-rose-600 duration-200;
+/* In utilities so it beats text-gray-400 but not hover:text-white */
+@layer utilities {
+    a:hover {
+        @apply text-rose-600 duration-200;
+    }
 }
 
 /* Tooltip */
-.tooltip {
-    @apply invisible absolute;
-    opacity: 0;
-}
+@layer components {
+    .tooltip {
+        @apply invisible absolute;
+        opacity: 0;
+    }
 
-.has-tooltip:hover .tooltip {
-    @apply visible z-50;
-    opacity: 100%;
-    transition:opacity 0.2s;
+    .has-tooltip:hover .tooltip {
+        @apply visible z-50;
+        opacity: 100%;
+        transition: opacity 0.2s;
+    }
 }

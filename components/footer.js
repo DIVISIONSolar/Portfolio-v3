@@ -1,7 +1,6 @@
 import {useState} from 'react';
-import Link from "next/link";
-import { siGithub, siDiscord, siTwitter, siInstagram } from 'simple-icons/icons';
-import { Linkedin, Mail } from 'lucide-react';
+import { siGithub, siDiscord } from 'simple-icons';
+import { Mail } from 'lucide-react';
 
 export default function Footer() {
     const initialDiscordText = 'DIVISIONSolar';
@@ -41,7 +40,7 @@ export default function Footer() {
                             <path d={siGithub.path} />
                         </svg>
                     </a>
-                    <button onClick={handleDiscordClick} className="text-gray-400 has-tooltip cursor-pointer hover:text-rose-600 duration-200">
+                    <button onClick={handleDiscordClick} className="relative text-gray-400 has-tooltip cursor-pointer hover:text-rose-600 duration-200">
                         <svg
                             fill="currentColor"
                             className="w-5 h-5"
@@ -50,33 +49,8 @@ export default function Footer() {
                             <title>{siDiscord.title}</title>
                             <path d={siDiscord.path} />
                         </svg>
-                        <span className='tooltip bg-gray-800 text-white rounded shadow-lg p-1 -mt-14'>{discordText}</span>
+                        <span className='tooltip right-0 whitespace-nowrap bg-gray-800 text-white rounded shadow-lg p-1 -mt-14'>{discordText}</span>
                     </button>
-                    <a href="https://joshs.pro/linkedin" className="text-gray-400" target="_blank" rel="noopener noreferrer">
-                        <Linkedin fill="currentColor" strokeWidth="0" className="w-5 h-5">
-                            <title>Linkedin</title>
-                        </Linkedin>
-                    </a>
-                    <a href="" className="text-gray-400" target="_blank" rel="noopener noreferrer">
-                        <svg
-                            fill="currentColor"
-                            className="w-5 h-5"
-                            viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <title>{siTwitter.title}</title>
-                            <path d={siTwitter.path} />
-                        </svg>
-                    </a>
-                    <a href="" className="text-gray-400" target="_blank" rel="noopener noreferrer">
-                        <svg
-                            fill="currentColor"
-                            className="w-5 h-5"
-                            viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <title>{siInstagram.title}</title>
-                            <path d={siInstagram.path} />
-                        </svg>
-                    </a>
                 </span>
             </footer>
         </>

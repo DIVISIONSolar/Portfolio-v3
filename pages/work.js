@@ -1,10 +1,11 @@
 import Layout from "../layout/layout";
 import { motion } from "framer-motion";
+import experience from "../data/experience.json";
 
 export default function Work() {
   return (
     <Layout title="My work">
-      <div className="flex flex-grow items-center">
+      <div className="flex grow items-center">
         <div className="w-full">
           <div className="container flex mx-auto justify-center">
             <motion.div
@@ -25,7 +26,7 @@ export default function Work() {
 
               <div className="w-11/12 mx-auto space-y-14">
 
-                {/* WORK EXPERIENCE */}
+                {/* WORK EXPERIENCE (from the resume, see scripts/import-resume.mjs) */}
                 <section>
                   <h2 className="text-3xl font-bold mb-6">
                     Work <span className="text-rose-500">Experience</span>
@@ -33,76 +34,28 @@ export default function Work() {
 
                   <div className="space-y-10">
 
-                    {/* AJAX NETWORKS */}
-                    <div>
-                      <div className="flex justify-between flex-wrap mb-1">
-                        <h3 className="text-xl font-semibold">
-                          Ajax Networks, LLC
-                        </h3>
-                        <span className="text-gray-400">
-                          February 2026 – Present
-                        </span>
+                    {experience.map((job) => (
+                      <div key={`${job.company}-${job.start}`}>
+                        <div className="flex justify-between flex-wrap mb-1">
+                          <h3 className="text-xl font-semibold">
+                            {job.company}
+                          </h3>
+                          <span className="text-gray-400">
+                            {job.start} – {job.end}
+                          </span>
+                        </div>
+
+                        <p className="text-gray-300 font-medium mb-3">
+                          {job.title}
+                        </p>
+
+                        <ul className="list-disc list-inside text-gray-400 space-y-1">
+                          {job.highlights.map((highlight) => (
+                            <li key={highlight}>{highlight}</li>
+                          ))}
+                        </ul>
                       </div>
-
-                      <p className="text-gray-300 font-medium mb-3">
-                        Chief Networking Officer (COO)
-                      </p>
-
-                      <ul className="list-disc list-inside text-gray-400 space-y-1">
-                        <li>
-                          Direct high-level network architecture (BGP, VPN, failover) and manage infrastructure scalability to 
-                          ensure maximum uptime.
-                        </li>
-                        <li>
-                          Govern firewall policies and orchestrate DDoS mitigation and incident response procedures to protect
-                          organizational assets.
-                        </li>
-                        <li>
-                          Manage network reliability initiatives and perform hands-on assembly, repair, and maintenance of
-                          physical server hardware.
-                        </li>
-                      </ul>
-                    </div>
-
-                    {/* SKYLINK */}
-                    <div>
-                      <div className="flex justify-between flex-wrap mb-1">
-                        <h3 className="text-xl font-semibold">
-                          Skylink Hosting LLC
-                        </h3>
-                        <span className="text-gray-400">
-                          November 2025 – February 2026
-                        </span>
-                      </div>
-
-                      <p className="text-gray-300 font-medium mb-3">
-                        Chief Executive Officer (CEO)
-                      </p>
-
-                      <ul className="list-disc list-inside text-gray-400 space-y-1">
-                        <li>
-                          Founded and operated a compute hosting company
-                          providing VPS, VDS, bare metal, and colocation
-                          services
-                        </li>
-                        <li>
-                          Directed infrastructure planning, hardware
-                          procurement, and deployment strategies
-                        </li>
-                        <li>
-                          Manage network reliability initiatives and perform hands-on assembly, repair, and maintenance of
-                          physical server hardware.
-                        </li>
-                        <li>
-                          Established Service Level Agreements (SLAs), uptime
-                          standards, and customer support workflows
-                        </li>
-                        <li>
-                          Oversaw pricing strategy, operational budgeting, and
-                          service expansion initiatives
-                        </li>
-                      </ul>
-                    </div>
+                    ))}
 
                   </div>
                 </section>

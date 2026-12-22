@@ -1,12 +1,12 @@
 import { useState } from "react";
 import Layout from "../layout/layout";
 import { motion } from "framer-motion";
-import { siBuymeacoffee, siPaypal, siCashapp } from "simple-icons/icons";
+import { siBuymeacoffee, siPaypal, siCashapp } from "simple-icons";
 
 export default function Donate() {
   return (
     <Layout title="Support me">
-      <div className="flex flex-grow items-center">
+      <div className="flex grow items-center">
         <div className="w-full">
           <div className="container flex mx-auto justify-center">
             <motion.div
@@ -39,7 +39,7 @@ export default function Donate() {
                       <title>{siBuymeacoffee.title}</title>
                       <path d={siBuymeacoffee.path} />
                     </svg>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       Josh Severo
                     </p>
                   </a>
@@ -58,7 +58,7 @@ export default function Donate() {
                       <title>{siPaypal.title}</title>
                       <path d={siPaypal.path} />
                     </svg>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       Josh Severo
                     </p>
                   </a>
@@ -77,7 +77,7 @@ export default function Donate() {
                       <title>{siCashapp.title}</title>
                       <path d={siCashapp.path} />
                     </svg>
-                    <p className="text-white text-xl overflow-ellipsis">
+                    <p className="text-white text-xl text-ellipsis">
                       $divisionsol
                     </p>
                   </a>
@@ -90,7 +90,7 @@ export default function Donate() {
                                             <title>{siBuymeacoffee.title}</title>
                                             <path d={siBuymeacoffee.path} />
                                         </svg>
-                                        <p className="text-white text-xl overflow-ellipsis">Josh Severo</p>
+                                        <p className="text-white text-xl text-ellipsis">Josh Severo</p>
                                     </a>
                                     <a href="https://www.buymeacoffee.com/joshsevero" className="bg-gray-800 text-white p-4 text-center rounded space-y-0.5" target="_blank" rel="noopener noreferrer">
                                         <svg
@@ -101,7 +101,7 @@ export default function Donate() {
                                             <title>{siBuymeacoffee.title}</title>
                                             <path d={siBuymeacoffee.path} />
                                         </svg>
-                                        <p className="text-white text-xl overflow-ellipsis">Josh Severo</p>
+                                        <p className="text-white text-xl text-ellipsis">Josh Severo</p>
                                     </a>
                                     <a href="https://www.buymeacoffee.com/joshsevero" className="bg-gray-800 text-white p-4 text-center rounded space-y-0.5" target="_blank" rel="noopener noreferrer">
                                         <svg
@@ -112,7 +112,7 @@ export default function Donate() {
                                             <title>{siBuymeacoffee.title}</title>
                                             <path d={siBuymeacoffee.path} />
                                         </svg>
-                                        <p className="text-white text-xl overflow-ellipsis">Josh Severo</p>
+                                        <p className="text-white text-xl text-ellipsis">Josh Severo</p>
                                     </a> */}
                 </div>
               </div>

@@ -125,7 +125,7 @@ const certifications = [
 export default function Certifications() {
   return (
     <Layout title="My Certifications">
-      <div className="flex flex-grow items-center">
+      <div className="flex grow items-center">
         <div className="w-full">
           <div className="container flex mx-auto justify-center">
             <motion.div
